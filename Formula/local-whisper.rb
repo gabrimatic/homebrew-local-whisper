@@ -3,8 +3,8 @@ class LocalWhisper < Formula
 
   desc "Local voice transcription with grammar correction for macOS"
   homepage "https://github.com/gabrimatic/local-whisper"
-  url "https://github.com/gabrimatic/local-whisper/archive/refs/tags/v1.11.3.tar.gz"
-  sha256 "bcf297a9e75acb400c9245649ac3f1165e9170ed5a11610364a977408db40cf5"
+  url "https://github.com/gabrimatic/local-whisper/archive/refs/tags/v1.12.0.tar.gz"
+  sha256 "44b53e8183c200880267ed70cebcc8c0b8fbeb36da267259af1aa630879035e5"
   license "PolyForm-Noncommercial-1.0.0"
   head "https://github.com/gabrimatic/local-whisper.git", branch: "main"
 
@@ -38,8 +38,8 @@ class LocalWhisper < Formula
   end
 
   resource "native-ui" do
-    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.11.2/LocalWhisperUI-1.11.2-arm64-homebrew.zip"
-    sha256 "43326cbaa8c6e76a3f7ccf8642bda33d734841acf6659f588257f8a3f68e738f"
+    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.12.0/LocalWhisperUI-1.12.0-arm64-homebrew.zip"
+    sha256 "18b3b59a51368632b4c2f55e5d92e1515f95256c0afbd590fd369bee165be12e"
   end
 
   resource "Jinja2" do
@@ -523,8 +523,8 @@ class LocalWhisper < Formula
   end
 
   resource "parakeet-mlx" do
-    url "https://files.pythonhosted.org/packages/f6/72/90a8cc7d86e37e9799dd822b52179042a60200a54f96d4c6213b06337154/parakeet_mlx-0.5.3-py3-none-any.whl"
-    sha256 "64c1f0f48445f6a1b99e6ddc2670f9b4d7218e0237ba883a8cfa850b24dca7c8"
+    url "https://files.pythonhosted.org/packages/d9/b4/2d95239546f50db0c3419ee33405d85a7f7407d11c6de19aa0a373d83887/parakeet_mlx-0.8.0-py3-none-any.whl"
+    sha256 "8055de83bb75097d3286ce68168356db9abe72431bd8c0b719bc5661ec5b2f0c"
   end
 
   resource "dacite" do
@@ -532,69 +532,9 @@ class LocalWhisper < Formula
     sha256 "053f7c3f5128ca2e9aceb66892b1a3c8936d02c686e707bee96e19deef4bc4a0"
   end
 
-  resource "librosa" do
-    url "https://files.pythonhosted.org/packages/b5/ba/c63c5786dfee4c3417094c4b00966e61e4a63efecee22cb7b4c0387dda83/librosa-0.11.0-py3-none-any.whl"
-    sha256 "0b6415c4fd68bff4c29288abe67c6d80b587e0e1e2cfb0aad23e4559504a7fa1"
-  end
-
-  resource "audioread" do
-    url "https://files.pythonhosted.org/packages/7e/16/fbe8e1e185a45042f7cd3a282def5bb8d95bb69ab9e9ef6a5368aa17e426/audioread-3.1.0-py3-none-any.whl"
-    sha256 "b30d1df6c5d3de5dcef0fb0e256f6ea17bdcf5f979408df0297d8a408e2971b4"
-  end
-
-  resource "numba" do
-    url "https://files.pythonhosted.org/packages/c5/cb/b6a39189f1f342baa04ad1055bb5f63ec4061ec1f80f6b34e90c68fe1e7f/numba-0.68.0-cp312-cp312-macosx_12_0_arm64.whl"
-    sha256 "0fdaa2f0256862ebbcd9632ef01ba2a4b94e6d116029e5051a92340d4050a501"
-  end
-
-  resource "llvmlite" do
-    url "https://files.pythonhosted.org/packages/d9/1f/2576416b3e9b73f77b8331b7f2e41ce5ae7bbff0489eb16d98099a71693c/llvmlite-0.50.0-cp312-cp312-macosx_12_0_arm64.whl"
-    sha256 "55f50a6b7c0b8de88b05d6bc407d70a60486ce024013997dc97e202bd187c75b"
-  end
-
   resource "scipy" do
     url "https://files.pythonhosted.org/packages/b2/02/cf107b01494c19dc100f1d0b7ac3cc08666e96ba2d64db7626066cee895e/scipy-1.17.1-cp312-cp312-macosx_12_0_arm64.whl"
     sha256 "fcb310ddb270a06114bb64bbe53c94926b943f5b7f0842194d585c65eb4edd76"
-  end
-
-  resource "scikit-learn" do
-    url "https://files.pythonhosted.org/packages/60/ea/57e57539ce175d774fc291ed091b0a6d756854b92cd92554c6bb4d0ae498/scikit_learn-1.9.1-cp312-cp312-macosx_12_0_arm64.whl"
-    sha256 "8c14ce41d561f7749f990b41d6703fe02c4669fbc485e598e069e0a1967b488e"
-  end
-
-  resource "threadpoolctl" do
-    url "https://files.pythonhosted.org/packages/43/3f/f88a53f60a472b46f4023f56d204dd7de33d34c5d2acbfa0d70a674e639e/threadpoolctl-3.7.0-py3-none-any.whl"
-    sha256 "cd8b60b5641b45c67bbf73c64c843235fc2d8a480c87389f52f5dbee893b86be"
-  end
-
-  resource "soxr" do
-    url "https://files.pythonhosted.org/packages/03/dc/200013a74641f8774664bbcd2346c695c05c2e300ea792adcb40a293eed0/soxr-1.1.0-cp312-abi3-macosx_11_0_arm64.whl"
-    sha256 "d6a7ad82b8d5f3fcc04b1d2ca055562b96af571e1d4fa7c6c61d0fb509ac43b4"
-  end
-
-  resource "lazy-loader" do
-    url "https://files.pythonhosted.org/packages/23/93/4e45e37f26c820216704b36b8e67cc55c490a7abd287a78a26a2c0e21386/lazy_loader-0.6-py3-none-any.whl"
-    sha256 "77253be3391b06124a0e16105bd663b6c54470af1a9ca8e1cf026f38d58ed056"
-  end
-
-  resource "pooch" do
-    url "https://files.pythonhosted.org/packages/2a/2d/d4bf65e47cea8ff2c794a600c4fd1273a7902f268757c531e0ee9f18aa58/pooch-1.9.0-py3-none-any.whl"
-    sha256 "f265597baa9f760d25ceb29d0beb8186c243d6607b0f60b83ecf14078dbc703b"
-  end
-
-  resource "msgpack" do
-    url "https://files.pythonhosted.org/packages/eb/c7/8576ad39f4ca42ddad26f68eb8621d2d0a60501193d480f504bd9d7f36c4/msgpack-1.2.3-cp312-cp312-macosx_11_0_arm64.whl"
-    sha256 "905a189853d6bdb204c7ae5f4ab77fb857448abfff574d3d93c62e2815b24b4f"
-  end
-
-  resource "decorator" do
-    url "https://files.pythonhosted.org/packages/05/7f/798705f5296a58ca505d600456748d1be48078eac8a7050d8a98bc9edb89/decorator-5.3.1-py3-none-any.whl"
-    sha256 "f47fe6fdbd2edd623ecfe36875d37aba411624e2670dd395dddae1358689bb3c"
-  end
-
-  resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/8d/15/1633010b26e88e872c93b67c0b6c5e174fb74cb6fb5c1472b4d51d4a8f22/platformdirs-4.13.0-py3-none-any.whl"
-    sha256 "3dbcf4cd708f21cf876c4eaa90e58412bc4f033d87143f41b1493ff77c25b7e1"
   end
 
   resource "cloudpickle" do
@@ -612,14 +552,34 @@ class LocalWhisper < Formula
     sha256 "6dff50fabc270ee5fd25d845d0b078ed20564579744d6d962850975996d2f9a4"
   end
 
-  resource "narwhals" do
-    url "https://files.pythonhosted.org/packages/d1/89/5d4c86da1130d9059681e5b6cd7645df5c10279a6a079c5c37dcb2cc6f3f/narwhals-2.27.1-py3-none-any.whl"
-    sha256 "d057df13f5852b8e157596e82eb5e955fad267425df5e420e0ee9863da483b31"
-  end
-
   resource "truststore" do
     url "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl"
     sha256 "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c"
+  end
+
+  resource "miniaudio" do
+    url "https://files.pythonhosted.org/packages/f7/ac/359fc3e924f8a58f4a507a288abd842bbc669f02831899c13ee87725aa8d/miniaudio-1.73-cp312-cp312-macosx_11_0_arm64.whl"
+    sha256 "cbce1b8d95c20781d161c229ae8d7f5b6bbc649cd1b2c72823f9f2c883787a8e"
+  end
+
+  resource "mlx-audio" do
+    url "https://files.pythonhosted.org/packages/58/17/13693b5b9cf46fcf059b15be5ec752d8c0d150b2d77b6aebeaf1eaa8cc18/mlx_audio-0.6.8-py3-none-any.whl"
+    sha256 "65b85dae7f42440253674db6db9ffa6b64c3f76a67214144a3a3d426474730d9"
+  end
+
+  resource "safetensors" do
+    url "https://files.pythonhosted.org/packages/f5/b1/fa7c600e7dceae12e9606c7578cbc9ff1e1ed55844883ee5c92205e86226/safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl"
+    sha256 "c80201d22cbf405b80647a60ada77bba06c8fba2da2743ba1e89cdcc39a81f25"
+  end
+
+  resource "sentencepiece" do
+    url "https://files.pythonhosted.org/packages/f8/a9/8dbb891f51a80f1f47afa3d5336b165e269c4fa87f47b7fba6fc34a4a6a0/sentencepiece-0.2.3-cp312-cp312-macosx_11_0_arm64.whl"
+    sha256 "9b39b16b889c9d3be4f00f1a0a4283ee81ad8af745d48023e5ab18c724019c08"
+  end
+
+  resource "transformers" do
+    url "https://files.pythonhosted.org/packages/1c/45/8aa25aeec09086bfd5fa094b91917ff52025c55907363fc94022eac4a0df/transformers-5.24.1-py3-none-any.whl"
+    sha256 "505b39d3e45a3715f3acb81b858eb245ce1a462373b7f99e26f0dcd41ed4cd0f"
   end
 
   def install
@@ -681,6 +641,8 @@ class LocalWhisper < Formula
         wh setup     Run first-time setup again
         wh update    Update Local Whisper and restart the service
         wh doctor    Check system health
+        wh models    Show, download or remove models
+        wh remote    Use a model on a server
         wh whisper   Text-to-speech
         wh listen    Record and transcribe
         wh config    Edit configuration
