@@ -3,8 +3,8 @@ class LocalWhisper < Formula
 
   desc "Local voice transcription with grammar correction for macOS"
   homepage "https://github.com/gabrimatic/local-whisper"
-  url "https://github.com/gabrimatic/local-whisper/archive/refs/tags/v1.11.2.tar.gz"
-  sha256 "68d50e4c8c41ce500a6595efa0fab649edd576f352450227f43a79ff9c2e4a5a"
+  url "https://github.com/gabrimatic/local-whisper/archive/refs/tags/v1.11.3.tar.gz"
+  sha256 "bcf297a9e75acb400c9245649ac3f1165e9170ed5a11610364a977408db40cf5"
   license "PolyForm-Noncommercial-1.0.0"
   head "https://github.com/gabrimatic/local-whisper.git", branch: "main"
 
@@ -163,8 +163,8 @@ class LocalWhisper < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/8e/a3/9bc26acff301fe1aaea1cc3d82a1d57e0a34df3e1cadbfa91ac2dbcdde5c/filelock-4.2.0-py3-none-any.whl"
-    sha256 "2ff5690882e8cdb00ef31fb3d01a3094c29f30985426c59495afb1733f3b7238"
+    url "https://files.pythonhosted.org/packages/28/00/db89d339bc4ecdc8087fa7b8607ba22ffc27bf96286f340c9620bea428b3/filelock-4.2.1-py3-none-any.whl"
+    sha256 "7be2662e9e826b9bba28afc0f843a123280d799a2ea44bb5d35ccec67905ae44"
   end
 
   resource "fsspec" do
@@ -223,8 +223,8 @@ class LocalWhisper < Formula
   end
 
   resource "kokoro-mlx" do
-    url "https://files.pythonhosted.org/packages/25/d4/c2fb5b9ba0eba611f24b975e0452d5c7113a7b8190c5770da01c245aeaa3/kokoro_mlx-0.1.3-py3-none-any.whl"
-    sha256 "86872d1c9423cfdedc125b86263cd1138da8499cae3351e526e80cb5aae01df1"
+    url "https://files.pythonhosted.org/packages/f5/b5/5d22867741687b0625fe97eddc0b92fb440f4ec180230d66eaffd6b13827/kokoro_mlx-0.1.4-py3-none-any.whl"
+    sha256 "6b4c58be88aa7204827dfa6b78330743c9100684cee91e82e588d8f65337823d"
   end
 
   resource "language-tags" do
@@ -358,8 +358,8 @@ class LocalWhisper < Formula
   end
 
   resource "qwen3-asr-mlx" do
-    url "https://files.pythonhosted.org/packages/5d/00/3e6f9bce7bada23390f753be71d79834cc695841a087a0211481161802b5/qwen3_asr_mlx-0.2.0-py3-none-any.whl"
-    sha256 "bfd9c08e01482780556d52782b6a25ebe4a921e2e817984c324e88dbe6fcc16b"
+    url "https://files.pythonhosted.org/packages/a2/01/446c61f0c4110e4c51296f961b0f1bc16e7231d772d65afa2739dd1625d8/qwen3_asr_mlx-0.3.0-py3-none-any.whl"
+    sha256 "cc85dd304e22cd2607f4a42854f03a17501ec8bfac446f8ff4a07301d620d485"
   end
 
   resource "rdflib" do
@@ -403,8 +403,8 @@ class LocalWhisper < Formula
   end
 
   resource "setuptools" do
-    url "https://files.pythonhosted.org/packages/95/9c/c510029fc6ef33a6275cd2c5d3cecd6613dfd6aa401d57c54f1c18852ccf/setuptools-84.0.0-py3-none-any.whl"
-    sha256 "51a52592b3b99e102b609654876bd65f19f999935166d1352678931132b0c670"
+    url "https://files.pythonhosted.org/packages/18/02/b4bbb90f8f29e334898ff45c6d9b1fffaa6f378017052b3023a06262b5f7/setuptools-84.1.0-py3-none-any.whl"
+    sha256 "5231689c6ac8156cd155cfb98c3fd6fb252c3e7e9bd3d78b64d3c55f132624c9"
   end
 
   resource "shellingham" do
