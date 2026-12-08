@@ -3,8 +3,8 @@ class LocalWhisper < Formula
 
   desc "Local voice transcription with grammar correction for macOS"
   homepage "https://github.com/gabrimatic/local-whisper"
-  url "https://github.com/gabrimatic/local-whisper/archive/refs/tags/v1.12.0.tar.gz"
-  sha256 "44b53e8183c200880267ed70cebcc8c0b8fbeb36da267259af1aa630879035e5"
+  url "https://github.com/gabrimatic/local-whisper/archive/refs/tags/v1.13.0.tar.gz"
+  sha256 "344c92d66430b4605143d637ba1c22871fcef78b6207c5627938830127435a04"
   license "PolyForm-Noncommercial-1.0.0"
   head "https://github.com/gabrimatic/local-whisper.git", branch: "main"
 
@@ -38,8 +38,8 @@ class LocalWhisper < Formula
   end
 
   resource "native-ui" do
-    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.12.0/LocalWhisperUI-1.12.0-arm64-homebrew.zip"
-    sha256 "18b3b59a51368632b4c2f55e5d92e1515f95256c0afbd590fd369bee165be12e"
+    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.13.0/LocalWhisperUI-1.13.0-arm64-homebrew.zip"
+    sha256 "aa2b2384e6977119e0bbb639cfe6f9eaeb771e25ce00293d0751d02794054c8b"
   end
 
   resource "Jinja2" do
