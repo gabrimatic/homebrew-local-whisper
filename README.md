@@ -48,7 +48,9 @@ brew style Formula/local-whisper.rb
 ```
 
 `--write` takes every URL and sha256 from PyPI. Update the `native-ui` resource
-to the release's menu-app zip by hand.
+to the release's menu-app zip by hand. The `en-core-web-sm` resource is the
+spaCy English model for read-aloud; move it only when the lock moves spaCy to
+a new minor version.
 
 ## More
 

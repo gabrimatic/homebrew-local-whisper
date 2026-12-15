@@ -37,7 +37,9 @@ from packaging.utils import (
 )
 
 FORMULA = Path(__file__).resolve().parents[1] / "Formula" / "local-whisper.rb"
-NON_PYTHON_RESOURCES = {"native-ui"}
+# Resources that do not come from the release's uv.lock: the menu app bundle
+# and the spaCy English model (published on GitHub, not PyPI).
+NON_PYTHON_RESOURCES = {"native-ui", "en-core-web-sm"}
 MACOS_MIN = (14, 0)  # mlx publishes macOS 14+ arm64 wheels only
 RESOURCE_RE = re.compile(
     r'  resource "(?P<name>[^"]+)" do\n'

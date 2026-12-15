@@ -42,6 +42,13 @@ class LocalWhisper < Formula
     sha256 "b08cf0399c85cf2c0e7c82136be15767e03e6727ec4ba7042a959958ef029a15"
   end
 
+  # Kokoro's English text step loads this spaCy model and otherwise downloads
+  # it into the keg on first read-aloud, again after every upgrade.
+  resource "en-core-web-sm" do
+    url "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl"
+    sha256 "1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85"
+  end
+
   resource "Jinja2" do
     url "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl"
     sha256 "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
