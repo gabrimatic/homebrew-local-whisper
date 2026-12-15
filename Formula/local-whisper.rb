@@ -38,8 +38,8 @@ class LocalWhisper < Formula
   end
 
   resource "native-ui" do
-    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.13.0/LocalWhisperUI-1.13.0-arm64-homebrew.zip"
-    sha256 "aa2b2384e6977119e0bbb639cfe6f9eaeb771e25ce00293d0751d02794054c8b"
+    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.13.1/LocalWhisperUI-1.13.1-arm64-homebrew.zip"
+    sha256 "b08cf0399c85cf2c0e7c82136be15767e03e6727ec4ba7042a959958ef029a15"
   end
 
   resource "Jinja2" do
