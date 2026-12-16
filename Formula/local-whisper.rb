@@ -38,8 +38,8 @@ class LocalWhisper < Formula
   end
 
   resource "native-ui" do
-    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.13.2/LocalWhisperUI-1.13.2-arm64-homebrew.zip"
-    sha256 "bd78de311e8283f8a5202c9905b447fbdcdad36cf951c3d41766f15cd773d2b8"
+    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.14.0/LocalWhisperUI-1.14.0-arm64-homebrew.zip"
+    sha256 "8d587d027a3a26a9ed696640b52074951f3fc069f5d7ff24ba8feb3c548e972a"
   end
 
   # Kokoro's English text step loads this spaCy model and otherwise downloads
@@ -170,8 +170,8 @@ class LocalWhisper < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/28/00/db89d339bc4ecdc8087fa7b8607ba22ffc27bf96286f340c9620bea428b3/filelock-4.2.1-py3-none-any.whl"
-    sha256 "7be2662e9e826b9bba28afc0f843a123280d799a2ea44bb5d35ccec67905ae44"
+    url "https://files.pythonhosted.org/packages/27/2d/cbdad25dc8ade52160e1fae87031eec54e819efe1e8d2ea59e7c48428c22/filelock-4.6.1-py3-none-any.whl"
+    sha256 "0f1ee9110f1af1516e3261b747b6b0e37329f441130399837c305e1d1344a091"
   end
 
   resource "fsspec" do
@@ -227,11 +227,6 @@ class LocalWhisper < Formula
   resource "jsonschema-specifications" do
     url "https://files.pythonhosted.org/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl"
     sha256 "98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe"
-  end
-
-  resource "kokoro-mlx" do
-    url "https://files.pythonhosted.org/packages/f5/b5/5d22867741687b0625fe97eddc0b92fb440f4ec180230d66eaffd6b13827/kokoro_mlx-0.1.4-py3-none-any.whl"
-    sha256 "6b4c58be88aa7204827dfa6b78330743c9100684cee91e82e588d8f65337823d"
   end
 
   resource "language-tags" do
@@ -362,11 +357,6 @@ class LocalWhisper < Formula
   resource "python-dateutil" do
     url "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl"
     sha256 "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
-  end
-
-  resource "qwen3-asr-mlx" do
-    url "https://files.pythonhosted.org/packages/a2/01/446c61f0c4110e4c51296f961b0f1bc16e7231d772d65afa2739dd1625d8/qwen3_asr_mlx-0.3.0-py3-none-any.whl"
-    sha256 "cc85dd304e22cd2607f4a42854f03a17501ec8bfac446f8ff4a07301d620d485"
   end
 
   resource "rdflib" do
@@ -570,8 +560,8 @@ class LocalWhisper < Formula
   end
 
   resource "mlx-audio" do
-    url "https://files.pythonhosted.org/packages/58/17/13693b5b9cf46fcf059b15be5ec752d8c0d150b2d77b6aebeaf1eaa8cc18/mlx_audio-0.6.8-py3-none-any.whl"
-    sha256 "65b85dae7f42440253674db6db9ffa6b64c3f76a67214144a3a3d426474730d9"
+    url "https://files.pythonhosted.org/packages/62/5d/f07c5e5a0206e8d24609fe3449e3e0970c8b48ac1bfd8b600a58277370dc/mlx_audio-0.6.12-py3-none-any.whl"
+    sha256 "9de18c5223cd2ee0aa37c57f7e4cbee0bb856fe0f259ce66fc04a55e406ca310"
   end
 
   resource "safetensors" do
@@ -587,6 +577,11 @@ class LocalWhisper < Formula
   resource "transformers" do
     url "https://files.pythonhosted.org/packages/1c/45/8aa25aeec09086bfd5fa094b91917ff52025c55907363fc94022eac4a0df/transformers-5.24.1-py3-none-any.whl"
     sha256 "505b39d3e45a3715f3acb81b858eb245ce1a462373b7f99e26f0dcd41ed4cd0f"
+  end
+
+  resource "ptts" do
+    url "https://files.pythonhosted.org/packages/4e/87/bd532005832a840d128da8e37b9a9bc8aa4601f1e7fac4884254fb370b42/ptts-0.9.0-cp39-abi3-macosx_11_0_arm64.whl"
+    sha256 "44a688dfe9ad897edc86a5fba84c531483a524e36993f352b3221bd256e4f894"
   end
 
   def install
