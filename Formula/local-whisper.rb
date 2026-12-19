@@ -652,6 +652,21 @@ class LocalWhisper < Formula
   end
 
   test do
-    assert_match "Local Whisper", shell_output("#{bin}/wh version")
+    output = shell_output("#{bin}/wh version")
+    if version.head?
+      assert_match(/^Local Whisper \d+\.\d+\.\d+\b/, output)
+    else
+      assert_match "Local Whisper #{version} (", output
+    end
+    assert_predicate prefix/"LocalWhisperUI.app/Contents/MacOS/LocalWhisperUI", :executable?
+
+    # Verify the packaged Phonon runtime without downloading models or starting the service.
+    system libexec/"bin/python", "-c", <<~PYTHON
+      from ptts import TTS
+      from whisper_voice.tts import create_tts_provider
+
+      assert callable(TTS)
+      assert create_tts_provider("phonon").provider_id == "phonon"
+    PYTHON
   end
 end
