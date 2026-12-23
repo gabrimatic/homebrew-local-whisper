@@ -3,8 +3,8 @@ class LocalWhisper < Formula
 
   desc "Local voice transcription with grammar correction for macOS"
   homepage "https://github.com/gabrimatic/local-whisper"
-  url "https://github.com/gabrimatic/local-whisper/archive/refs/tags/v1.14.0.tar.gz"
-  sha256 "52394dacd560134cad530e25a0186a296deb43ebeda63f5a3c9ca0f6ae36d89e"
+  url "https://github.com/gabrimatic/local-whisper/archive/refs/tags/v1.15.0.tar.gz"
+  sha256 "78f77f78c0a68e17bddabc96e3a8d3e8d1f2a50ccb395ca002d123878d2ad1fa"
   license "PolyForm-Noncommercial-1.0.0"
   head "https://github.com/gabrimatic/local-whisper.git", branch: "main"
 
