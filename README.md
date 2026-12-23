@@ -11,27 +11,27 @@ brew install gabrimatic/local-whisper/local-whisper
 ## Setup
 
 ```bash
-wh setup
+lw setup
 ```
 
-`wh setup` downloads the default local model, checks Microphone and Accessibility permission, and starts the background service.
+`lw setup` downloads the default local model, puts Local Whisper into Applications, and opens it. The app asks for Microphone and Accessibility under its own name.
 
 ## Usage
 
 Double-tap **Right Option** to record, tap to stop. Transcribed text goes to the clipboard.
 
 ```bash
-wh                    # Status and help
-wh setup             # Run first-time setup again
-wh whisper "hello"    # Text-to-speech
-wh listen             # Record and transcribe
-wh config             # Edit settings
+lw                    # Status and help
+lw setup             # Run first-time setup again
+lw whisper "hello"    # Text-to-speech
+lw listen             # Record and transcribe
+lw config             # Edit settings
 ```
 
 ## Requirements
 
 - macOS on Apple Silicon
-- macOS 26 or later for the menu bar app; earlier macOS runs the background service headless
+- macOS 26 or later for the app; earlier macOS runs the engine without it
 - ~3GB disk space (code + models)
 
 ## Maintaining the formula
