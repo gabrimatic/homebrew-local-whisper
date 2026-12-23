@@ -1,8 +1,7 @@
 name: CI
 
+# Not on push: the release script checks the formula on the author's Mac first.
 on:
-  push:
-    branches: [main]
   pull_request:
     branches: [main]
 
