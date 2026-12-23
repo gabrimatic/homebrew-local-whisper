@@ -55,3 +55,7 @@ a new minor version.
 ## More
 
 See the [main repository](https://github.com/gabrimatic/local-whisper) for full documentation.
+
+## License
+
+Copyright (c) 2025-2026 Soroush Yousefpour. All rights reserved. This tap is the official Homebrew source of Local Whisper, for installing it and nothing else. Copying, changing, and sharing the formula or the app is not allowed. See [LICENSE](LICENSE) (PolyForm Strict 1.0.0) and the [notice](https://github.com/gabrimatic/local-whisper/blob/main/NOTICE.md). Pull requests are closed.
