@@ -38,8 +38,8 @@ class LocalWhisper < Formula
   end
 
   resource "native-ui" do
-    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.14.0/LocalWhisperUI-1.14.0-arm64-homebrew.zip"
-    sha256 "8d587d027a3a26a9ed696640b52074951f3fc069f5d7ff24ba8feb3c548e972a"
+    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.15.0/LocalWhisperUI-1.15.0-arm64-homebrew.zip"
+    sha256 "f7fe9387c4e79b919b99ca97c4f4443a6587d8789afce9c66daf5efbe210171c"
   end
 
   # Kokoro's English text step loads this spaCy model and otherwise downloads
