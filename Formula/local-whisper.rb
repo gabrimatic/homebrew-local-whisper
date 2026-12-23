@@ -3,9 +3,9 @@ class LocalWhisper < Formula
 
   desc "Local voice transcription with grammar correction for macOS"
   homepage "https://github.com/gabrimatic/local-whisper"
-  url "https://github.com/gabrimatic/local-whisper/archive/refs/tags/v1.15.0.tar.gz"
-  sha256 "78f77f78c0a68e17bddabc96e3a8d3e8d1f2a50ccb395ca002d123878d2ad1fa"
-  license "PolyForm-Noncommercial-1.0.0"
+  url "https://github.com/gabrimatic/local-whisper/archive/refs/tags/v1.16.0.tar.gz"
+  sha256 "aa030663fd47789def42b3f15401cd371e696445a06eaee860d1aba93bb0ba53"
+  license :cannot_represent # PolyForm Strict 1.0.0
   head "https://github.com/gabrimatic/local-whisper.git", branch: "main"
 
   depends_on arch: :arm64
@@ -38,8 +38,8 @@ class LocalWhisper < Formula
   end
 
   resource "native-ui" do
-    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.15.0/LocalWhisperUI-1.15.0-arm64-homebrew.zip"
-    sha256 "f7fe9387c4e79b919b99ca97c4f4443a6587d8789afce9c66daf5efbe210171c"
+    url "https://github.com/gabrimatic/local-whisper/releases/download/v1.16.0/LocalWhisper-1.16.0-arm64.zip"
+    sha256 "418615391955341258c5f898023673dc80f22b21fedb9f3cf50315d1f3b70be8"
   end
 
   # Kokoro's English text step loads this spaCy model and otherwise downloads
@@ -604,12 +604,15 @@ class LocalWhisper < Formula
     venv.pip_install_and_link buildpath
 
     resource("native-ui").stage do
-      prefix.install "LocalWhisperUI.app"
+      prefix.install "Local Whisper.app"
     end
   end
 
+  # The app starts itself at login. Before 1.16 this service did, and updates
+  # from those versions still restart it: it then opens the app and retires.
+  # Before macOS 26, where the app does not run, it runs the engine alone.
   service do
-    run [opt_bin/"wh", "_run"]
+    run [opt_bin/"lw", "_run"]
     keep_alive false
     environment_variables PATH:                        "#{HOMEBREW_PREFIX}/bin:/usr/bin:/bin:/usr/sbin:/sbin",
                           HF_HUB_CACHE:                "#{Dir.home}/.whisper/models",
@@ -622,43 +625,42 @@ class LocalWhisper < Formula
   def caveats
     <<~EOS
       First-time setup:
-        wh setup
+        lw setup
 
-      This downloads the default local speech model, checks Microphone and
-      Accessibility permissions, and starts the background service.
+      This downloads the default speech model, puts Local Whisper into
+      Applications, and opens it. The app asks for Microphone and
+      Accessibility. Allow both.
 
       Usage:
         Double-tap Right Option to record, tap to stop.
         Text is transcribed and copied to clipboard.
 
-      Permissions:
-        macOS will prompt for Accessibility and Microphone access.
-        Grant them to "Python" in System Settings > Privacy & Security.
+      CLI (called wh before 1.16; wh still works):
+        lw status    Show whether it is running
+        lw start     Open Local Whisper
+        lw stop      Quit it
+        lw restart   Quit and open it again
+        lw update    Update and open the new version
+        lw doctor    Check system health
+        lw models    Show, download or remove models
+        lw remote    Use a model on a server
+        lw whisper   Text-to-speech
+        lw listen    Record and transcribe
+        lw config    Edit configuration
 
-      CLI:
-        wh status    Show service status
-        wh start     Start the background service
-        wh stop      Stop the background service
-        wh restart   Restart the background service
-        wh setup     Run first-time setup again
-        wh update    Update Local Whisper and restart the service
-        wh doctor    Check system health
-        wh models    Show, download or remove models
-        wh remote    Use a model on a server
-        wh whisper   Text-to-speech
-        wh listen    Record and transcribe
-        wh config    Edit configuration
+      Before brew uninstall, run lw uninstall. It removes the app, its
+      permissions, settings, and models.
     EOS
   end
 
   test do
-    output = shell_output("#{bin}/wh version")
+    output = shell_output("#{bin}/lw version")
     if version.head?
       assert_match(/^Local Whisper \d+\.\d+\.\d+\b/, output)
     else
       assert_match "Local Whisper #{version} (", output
     end
-    assert_predicate prefix/"LocalWhisperUI.app/Contents/MacOS/LocalWhisperUI", :executable?
+    assert_predicate prefix/"Local Whisper.app/Contents/MacOS/Local Whisper", :executable?
 
     # Verify the packaged Phonon runtime without downloading models or starting the service.
     system libexec/"bin/python", "-c", <<~PYTHON
